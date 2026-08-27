@@ -1,0 +1,2 @@
+-- Local development seed placeholder.
+-- Create users through Supabase Auth, then connect them with create_invite/accept_invite.
